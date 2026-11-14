@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>CV Builder — BUBT TAFE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bar">
+ <h1>CV Builder · BUBT TAFE</h1>
+ <label>Template <select id="tpl"><option value="classic">Classic</option><option value="modern">Modern</option></select></label>
+ <label>Color <input type="color" id="ac" value="#0b2545"></label>
+ <button id="clear">Clear all</button>
+ <button class="go" id="print">Download PDF</button><small class="print-hint">In the print window, choose “Save as PDF” as the destination.</small>
+</div>
+<div class="wrap">
+ <div class="editor" id="editor"></div>
+ <div class="stage"><div class="paper classic" id="paper"></div></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
